@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lov na Krugove</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- NAVIGACIJA -->
+    <nav>
+        <div class="version">v.01</div>
+        <ul class="nav-links">
+            <li><a href="#pocetna">Početna</a></li>
+            <li><a href="#o-igrici">O igrici</a></li>
+        </ul>
+    </nav>
+
+    <!-- ANIMIRANE LOPTICE U POZADINI -->
+    <div class="circles-background">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <!-- GLAVNI SADRŽAJ -->
+    <main id="pocetna">
+        <h1>LOV NA KRUGOVE</h1> 
+        
+        <!-- SCORE SEKCIJA -->
+        <div class="score-container">
+            <div class="score-item">
+                <span class="score-label">Highscore:</span>
+                <span class="score-value" id="highscore">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Score:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+        </div> 
+        
+
+
+
+        <!-- DUGMAD -->
+        <div class="button-container"> 
+            <a href="game.html" class="btn btn-play">PLAY</a> 
+        </div>
+    </main> 
+    
+
+
+    <!-- MODAL - O IGRICI -->
+    <div id="modalOIgrici" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeBtn">&times;</span>
+            
+            
+        <h2>O IGRICI</h2>
+            <div class="modal-text">
+                <p><strong>Cilj igre:</strong> Jedeš male krugove, bježiš od velikih!</p>
+                <p><strong>Kako se igra:</strong> Mišem kontrolišeš svoju loptu. Pojedi manje krugove da rasteš i dobijaš poene.</p>
+                <p><strong>Kraj igre:</strong> Igra se završava ako te pojede veći krug ili eksplodira bomba pored tebe.</p>
+                <p>Sretno!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <ul class="social-links">
+            <a href="https://twitter.com" aria-label="Twitter" title="Twitter" target="_blank">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://instagram.com" aria-label="Instagram" title="Instagram" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://discord.com" aria-label="Discord" title="Discord" target="_blank">
+                <i class="fa-brands fa-discord"></i>
+            </a>
+        </ul>
+    </footer>
+
+    <script src="js/style.js"></script>
+</body>
+
+</html>

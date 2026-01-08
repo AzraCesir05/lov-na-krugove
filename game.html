@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Igra - Lov na Krugove</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+
+<body>
+  <button id="muteBtn" class="mute-btn">🔊</button>
+
+  <nav>
+    <div class="version">v.01</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Početna</a></li>
+      <li><a href="index.html#o-igrici">O igrici</a></li>
+    </ul>
+  </nav>
+
+  <main class="game-main">
+    <h1>LOV NA KRUGOVE</h1>
+
+    <div class="game-container">
+      <div class="sidebar">
+        <div class="leaderboard">
+          <h3>SCOREBOARD</h3>
+          <div class="score-box">
+            <div class="score-row">
+              <span class="label">Highscore:</span>
+              <span class="value" id="highScore">0</span>
+            </div>
+            <div class="score-row">
+              <span class="label">Score:</span>
+              <span class="value" id="currentScore">0</span>
+            </div>
+            <div class="score-row">
+              <span class="label">Time:</span>
+              <span class="value" id="timeLeft">60</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-controls">
+          <button class="btn btn-play" id="startGame">START</button>
+          <a href="index.html" class="btn btn-quit">NAZAD</a>
+        </div>
+      </div>
+
+      <!-- ✅ WRAPPER zbog game-over overlay-a -->
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" class="game-canvas" width="700" height="500"></canvas>
+        <!-- overlay se ubacuje JS-om ovdje -->
+      </div>
+
+      <div class="hints-container">
+        <div class="hints-header">
+          <span class="hints-icon">💡</span>
+          <h3>HINTS</h3>
+        </div>
+        <div class="hints-content">
+          <div class="hint-item">
+            <span class="hint-emoji">💣</span>
+            <p>Pojedi <strong>bombu</strong> prije nego eksplodira!</p>
+          </div>
+          <div class="hint-item">
+            <span class="hint-emoji">🛡️</span>
+            <p>Štit te <strong>štiti</strong> od jednog udara!</p>
+          </div>
+          <div class="hint-item">
+            <span class="hint-emoji">⏰</span>
+            <p>Sat dodaje <strong>+10 sekundi</strong>!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
